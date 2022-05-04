@@ -32,6 +32,7 @@ Dakle, prijava gosta bi se vršila preko QR koda koji bi se nalazio na stolu u k
 
 ## Tehnologije i oprema
 * Microsoft Visual Studio 2022
+* Microsoft Project 2013
 * C# (.NET Framework)
 * Microsoft SQL Server
 * GitHub
