@@ -14,8 +14,12 @@ Zaduženja:
 3.** Pregled podataka o zaposleniku** - Admin i zaposlenik imaju mogućnost pregleda podataka u zaposlenicima, no samo admin ima mogućnost promjene podataka o zaposleniku te dodavanje novog zaposlenika.
 * **Antun Smojvir**
 1. **Kreiranje i izdavanje računa** - Zaposlenik izdaje račun gostu na kojemu se nalazi QR kod koji vodi na aplikaciju gdje se može platiti navedeni iznos, no nije nužno. U slučaju da gost izrazi želju, račun se može poslati i u PDF obliku na uneseni e-mail.
-2. 
+2. **Pregled cjenika pića** - Admin, zaposlenik i gost imaju mogućnost pregleda cjenik pića.
+3. **Kreiranje i pregled izvještaja** - Admin ima mogućnost kreiranja izvještaja o radu za određeno vremensko razdoblje.
 * **Tin Sopić**
+1. **Pregled narudžbi** - Zaposlenik ima mogućnost pregleda svih narudžbi te dodjeljivanja statusa pojedine narudžbe.
+2. **Izmjena cjenika pića** - Admin ima mogućnost izmjene cjenika pića te ispisa cjenika u PDF obliku.
+3. **Odobravanje rezervacije** - Admin pregledava i upravljaju na dodane rezervacije gostiju. Slanje obavijesti o rezervaciji gostu.
 
 Mentor: **Marko Mijač**
 ## Plan projekta
