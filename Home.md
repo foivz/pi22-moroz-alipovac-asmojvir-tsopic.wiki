@@ -4,7 +4,6 @@
 ## Projektni tim
 Članovi tima: 
 * **Marin Oroz**
-Zaduženja: 
 1. **Prijava** - Izrada sučelja za prijavu korisnika u ulogama admina, zaposlenika ili gosta.
 2. **Pregled i dodavanje rezervacije** - Admin i zaposlenik imaju mogućnost dodavanja rezervacije lokala na zahtjev gosta. Mogućnost pregleda rezervacije imaju sve uloge, dakle gost, zaposlenik i admin.
 3. **Upravljanje rasporedom smjena** - Mogućnost upravljanja, uređivanja i kreiranja rasporeda smjena ima samo uloga admina.
