@@ -23,4 +23,4 @@ Zaduženja:
 
 Mentor: **Marko Mijač**
 ## Plan projekta
-
+### Metodološki pristup 
