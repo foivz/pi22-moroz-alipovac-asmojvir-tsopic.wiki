@@ -21,5 +21,6 @@
 3. **Odobravanje rezervacije** - Admin pregledava i upravljaju na dodane rezervacije gostiju. Slanje obavijesti o rezervaciji gostu.
 
 Mentor: **Marko Mijač**
-## Plan projekta
-### Metodološki pristup 
+## Opis aplikacijske domene
+Ovaj projekt je usmjeren na izradu aplikacije koja će zaposlenicima omogućiti prijavu u aplikaciju, olakšati zaprimanje i pregled narudžbi te smanjiti mogućnost donošenja krivog pića za stol, kreiranje i izdavanje računa, pregled ponude pića te izmjenu podataka kao što su cijena i naziv istih, generiranje statistike o narudžbama, omogućiti dodavanje rezervacije lokala za događaje, pregled dnevnog, tjednog ili mjesečnog izvještaja, omogućuje adminu upravljanje rasporedom smjena svih zaposlenika te pregled i uređivanje podataka o zaposleniku.
+Razlog odabira ove tematike je ta što, po iskustvu, ugostiteljski lokali, pa s tim i kafići, često funkcioniraju u neorganiziranom okruženju u kojemu se ne zna tko što radi i slično. Pomoću ove aplikacije bi pokušali organizirati rad kafića te pojednostaviti određene dnevne zadatke i funkcije zaposlenika, a samim time i ubrzali njihov rad. S tim bi povećali zadovoljstvo gostiju jer će prije biti posluženi, ali i njima omogućili drugačije načine obavljanja određenih radnji kao što su naručivanje pića, plaćanje računa, iznajmljivanje prostora i slično.
