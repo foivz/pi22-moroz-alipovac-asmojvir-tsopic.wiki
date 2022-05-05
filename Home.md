@@ -18,7 +18,7 @@
 * **Tin Sopić**
 1. **Pregled narudžbi** - Zaposlenik ima mogućnost pregleda svih narudžbi te dodjeljivanja statusa pojedine narudžbe.
 2. **Izmjena cjenika pića** - Admin ima mogućnost izmjene cjenika pića te ispisa cjenika u PDF obliku.
-3. **Odobravanje rezervacije** - Admin pregledava i upravlja dodanim rezervacijama gostiju. Slanje obavijesti o rezervaciji gostu preko emaila.
+3. **Odobravanje rezervacije** - Admin pregledava i upravlja dodanim rezervacijama gostiju. Slanje obavijesti o rezervaciji gostu preko email-a.
 
 Mentor: **Marko Mijač**
 ## Opis aplikacijske domene
