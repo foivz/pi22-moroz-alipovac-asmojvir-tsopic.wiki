@@ -1,6 +1,6 @@
 # Caffe bar "U miru"
 ## O projektu
-**(Naziv softwarea)** je projekt baziran na izradi aplikacije koja bi zaposlenicima Caffe bar "U miru" olakšala i modernizirali obavljanje svojih dužnosti i zadataka tijekom radnog dana. 
+**(Naziv softwarea)** je projekt baziran na izradi aplikacije koja bi zaposlenicima Caffe bar "U miru" olakšala i modernizirala obavljanje svojih dužnosti i zadataka tijekom radnog dana. 
 ## Projektni tim
 Članovi tima: 
 * **Marin Oroz**
