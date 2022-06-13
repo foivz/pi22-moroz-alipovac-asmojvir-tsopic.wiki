@@ -4,8 +4,8 @@
 ## Projektni tim
 Članovi tima: 
 * **Marin Oroz**
-1. **Prijava** - Izrada sučelja za prijavu korisnika u ulogama admina, zaposlenika ili gosta.
-2. **Kreiranje narudžbe** - Gost se prijavljuje u aplikaciju te ima mogućnost unosa nove narudžbe pića. Pri unosu nove narudžbe se prikazuje popis ponuđenih pića i njihova cijena.
+
+
 3. **Upravljanje rasporedom smjena** - Mogućnost upravljanja, uređivanja i kreiranja rasporeda smjena ima samo uloga admina.
 
 * **Antonio Lipovac**
@@ -20,9 +20,11 @@
 3. **Kreiranje i pregled izvještaja** - Admin ima mogućnost kreiranja izvještaja o radu za određeno vremensko razdoblje.
 
 * **Tin Sopić**
-1. **Pregled narudžbi** - Zaposlenik ima mogućnost pregleda svih narudžbi te dodjeljivanja statusa pojedine narudžbe.
-2. **Kreiranje i izdavanje računa** - Zaposlenik odabire neposluženu narudžbu, tako da vidi popis artikala na narudžbi. Može izdati račun za odabranu narudžbu. 
-3. **Pregled podataka o zaposleniku** - Admin i zaposlenik imaju mogućnost pregleda podataka o zaposlenicima, no samo admin ima mogućnost promjene podataka o zaposleniku te dodavanje novog zaposlenika. 
+1. **Prijava** - Izrada sučelja za prijavu korisnika u ulogama admina, zaposlenika ili gosta.
+2. **Kreiranje narudžbe** - Gost se prijavljuje u aplikaciju te ima mogućnost unosa nove narudžbe pića. Pri unosu nove narudžbe se prikazuje popis ponuđenih pića i njihova cijena.
+3. **Pregled narudžbi i izdavanje računa** - Zaposlenik ima mogućnost pregleda svih narudžbi te dodjeljivanja statusa pojedine narudžbe.
+
+
 
 
 Mentor: **Marko Mijač**
